@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+data/
+replay/
+_workshop.xml
+.env
+results/usage*
+results/
+data/
