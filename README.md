@@ -2,7 +2,7 @@
 
 A parcel sorter has two encoders per joint. The primary is precise until it fails. The backup has backlash and flex. Switching too early can spoil a delivery. Waiting too long can send the arm to the wrong shelf.
 
-**[Watch the 26-second comparison](media/Tabby-Senses.mp4)** · [Decision loop](tabby_senses/sim.py) · [Replay inputs](decisions/) · [Door 17](https://platform.priorlabs.ai/advent/day/17)
+**[Watch the 26-second comparison](https://himanshu748.github.io/tabpfn-workshop/tabby/)** · [Decision loop](tabby_senses/sim.py) · [Replay inputs](decisions/) · [Door 17](https://platform.priorlabs.ai/advent/day/17)
 
 ![A stuck pan encoder sends the left arm off course. On the right, TabPFN triggers a switch to backup.](media/failover.gif)
 
