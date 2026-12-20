@@ -1,5 +1,7 @@
 # Tabby Senses  ·  When should a robot distrust its own joints?
 
+**[Replay the first warnings tick by tick](https://himanshu748.github.io/tabpfn-workshop/tabby/#lab)** · Interactive replay using recorded results. No API key required.
+
 A parcel sorter has two encoders per joint. The primary is precise until it fails. The backup has backlash and flex. Switching too early can spoil a delivery. Waiting too long can send the arm to the wrong shelf.
 
 **[Watch the 26-second comparison](https://himanshu748.github.io/tabpfn-workshop/tabby/)** · [Decision loop](tabby_senses/sim.py) · [Replay inputs](decisions/) · [Door 17](https://platform.priorlabs.ai/advent/day/17)
